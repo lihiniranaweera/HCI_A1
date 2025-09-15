@@ -1,5 +1,7 @@
-This project is a simple, responsive web app for managing and visualizing a weekly schedule.
-It includes a grid-based timetable, a time column with aligned hour labels, and a search bar for quickly finding courses.
+This project is a static HTML/CSS implementation of the opening screen of my redesign
+of Path@Penn. Please note that the static is designed to adjust to the size of the current
+device's screen. To view the static page in the proper phone dimensions, please use the
+Chrome DevTools and toggle to an iPhone SE for the intended dimensions. Thank you!
 
 Setup:
 1. Clone/download repository
